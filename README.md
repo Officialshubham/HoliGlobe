@@ -126,7 +126,7 @@ GRANT ALL PRIVILEGES ON DATABASE holiday_db TO user_name;
 \q
 ```
 Note:
-Make sure that user_name is chosen and password is set in resources > secrets > .env file.
+Make sure that user_name is chosen and password is set in backend > .env file.
 
 ### 3. Configure the backend
 
