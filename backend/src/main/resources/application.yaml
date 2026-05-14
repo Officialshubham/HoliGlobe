@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: holiglobe
+  datasource:
+    url: jdbc:postgresql://localhost:5432/holiday_db
+    username: shubham
+    password: shubham
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update          # Use 'validate' + Flyway in production
+    show-sql: true
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port:8080
+
+nager:
+  api:
+    base-url: https://date.nager.at/api/v3
+
+logging:
+  level:
+    io,github.officialshubham.holiglobe: DEBUG
+    org.hibernate.SQL: DEBUG
